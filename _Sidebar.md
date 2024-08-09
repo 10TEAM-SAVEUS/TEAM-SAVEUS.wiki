@@ -5,8 +5,5 @@
 - [코딩 컨벤션](Coding-Convention)
 - [브랜치 컨벤션](Branch-Convention)
 
-## 기술서류
-- [프로젝트 개요](Project-Overview)
-- [API 문서](API-Documentation)
-- [설치 가이드](Installation-Guide)
-- [사용자 매뉴얼](User-Manual)
+## 설계문서
+- [다이어그램 및 구조도](Project-Overview)
